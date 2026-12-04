@@ -68,6 +68,17 @@ background: var(--acc); color: #fff; font-weight: bold; font-size: 16px; text-de
 .segmento { display: flex; background: #E6E9EE; border-radius: 10px; padding: 3px; margin-bottom: 10px; }
 .segmento button { flex: 1; border: 0; background: transparent; padding: 9px; border-radius: 8px; color: var(--muted); font-weight: bold; font-size: 14px; }
 .segmento button.on { background: #fff; color: var(--navy); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+.pest-est { display: flex; gap: 4px; margin-top: 6px; }
+.pest { position: relative; z-index: 1; margin-bottom: -1px; border: 1px solid transparent; border-bottom: 0; border-radius: 10px 10px 0 0;
+background: transparent; padding: 10px 16px; color: var(--muted); font-weight: bold; font-size: 14px; font-family: inherit; cursor: pointer; }
+.pest.on { background: #EEF8F7; border-color: #9FCFCB; color: var(--navy); }
+.caja-est { background: #EEF8F7; border: 1px solid #9FCFCB; border-radius: 0 10px 10px 10px; padding: 10px 8px; margin-bottom: 12px; }
+.caja-est .concepto { margin: 14px -8px 6px; }
+.segmento.mini { display: inline-flex; background: #fff; border: 1px solid #9FCFCB; border-radius: 999px; padding: 2px; margin-bottom: 8px; }
+.segmento.mini button { flex: none; padding: 5px 14px; font-size: 13px; border-radius: 999px; }
+.segmento.mini button.on { background: var(--navy); color: #fff; box-shadow: none; }
+.boton.deshab { opacity: .5; border-style: dashed; pointer-events: none; }
+.nota-fotos { font-size: 12px; color: var(--warn); background: var(--warnbg); border-radius: 8px; padding: 8px 10px; margin-top: 6px; line-height: 1.35; }
 .concepto { position: sticky; top: 58px; z-index: 5; margin: 16px -12px 6px; padding: 9px 14px; background: var(--light); color: var(--navy);
 font-weight: bold; font-size: 15px; border-top: 1px solid #B9DEDB; border-bottom: 1px solid #B9DEDB; }
 .concepto .num { display: inline-block; min-width: 26px; margin-right: 6px; padding: 1px 6px; border-radius: 6px; background: var(--navy); color: #fff; text-align: center; font-size: 13px; }
@@ -170,7 +181,8 @@ table.ctl tr.tot td { font-weight: bold; border-top: 2px solid var(--navy); back
 main { max-width: 900px; padding: 24px 0 120px; }
 .barra .dentro { max-width: 900px; }
 .barra .boton { min-width: 140px; }
-.concepto { margin: 20px 0 8px; border: 1px solid #B9DEDB; border-radius: 8px; }
+.concepto, .caja-est .concepto { margin: 20px 0 8px; border: 1px solid #B9DEDB; border-radius: 8px; }
+.caja-est { padding: 14px; }
 .sub { margin-left: 32px; padding: 10px 14px; }
 .sub .captura input { width: 110px; }
 .sub:hover, a.card:hover { border-color: #9FCFCB; }
