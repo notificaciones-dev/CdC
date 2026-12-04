@@ -1,6 +1,6 @@
 [hidden] { display: none !important; }
 :root {
---navy: #1F3864; --acc: #2E75B6; --light: #DEEAF6; --gray: #F4F5F7; --line: #D9DCE1; --txt: #222; --muted: #6B7280;
+--navy: #0F5257; --acc: #138A8A; --light: #DDF1F0; --gray: #F4F5F7; --line: #D9DCE1; --txt: #222; --muted: #6B7280;
 --ok: #1B7F3B; --okbg: #E6F4EA; --warn: #8A5A00; --warnbg: #FFF4D6; --err: #B42318; --errbg: #FDECEA;
 --borrador: #C2620A; --borradorbg: #FFF1E3;
 }
@@ -32,7 +32,7 @@ main { max-width: 720px; margin: 0 auto; padding: 14px 12px 110px; }
 h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .6px; color: var(--muted); margin: 22px 4px 8px; }
 .muted { color: var(--muted); } .small { font-size: 13px; }
 .card { display: block; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px; margin-bottom: 10px; color: inherit; text-decoration: none; }
-a.card:active { border-color: var(--acc); background: #FAFCFF; }
+a.card:active { border-color: var(--acc); background: #F7FCFC; }
 .card .fila { display: flex; align-items: center; gap: 10px; }
 .card .crece { flex: 1; min-width: 0; }
 .card .tit { font-weight: bold; color: var(--navy); }
@@ -69,7 +69,7 @@ background: var(--acc); color: #fff; font-weight: bold; font-size: 16px; text-de
 .segmento button { flex: 1; border: 0; background: transparent; padding: 9px; border-radius: 8px; color: var(--muted); font-weight: bold; font-size: 14px; }
 .segmento button.on { background: #fff; color: var(--navy); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
 .concepto { position: sticky; top: 58px; z-index: 5; margin: 16px -12px 6px; padding: 9px 14px; background: var(--light); color: var(--navy);
-font-weight: bold; font-size: 15px; border-top: 1px solid #C9DAEE; border-bottom: 1px solid #C9DAEE; }
+font-weight: bold; font-size: 15px; border-top: 1px solid #B9DEDB; border-bottom: 1px solid #B9DEDB; }
 .concepto .num { display: inline-block; min-width: 26px; margin-right: 6px; padding: 1px 6px; border-radius: 6px; background: var(--navy); color: #fff; text-align: center; font-size: 13px; }
 .concepto .desc { font-weight: normal; font-size: 13px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-top: 3px; }
 .concepto.abierto .desc { -webkit-line-clamp: unset; }
@@ -151,16 +151,16 @@ label { display: block; font-size: 13px; color: var(--muted); margin: 12px 0 5px
 .tbl td.id { font-size: 12px; color: var(--muted); white-space: nowrap; }
 .tbl td.sangria { padding-left: 18px; min-width: 220px; }
 .tbl tr.grp td { background: var(--light); border-top: 2px solid #fff; }
-.tbl tr.clic { cursor: pointer; } .tbl tr.clic:hover td { background: #FAFCFF; }
+.tbl tr.clic { cursor: pointer; } .tbl tr.clic:hover td { background: #F7FCFC; }
 .tbl .small { font-size: 12px; } .tbl .muted { color: var(--muted); }
 table.ctl td, table.ctl th { font-size: 12px; }
 table.ctl td:nth-child(2) { min-width: 200px; }
-table.ctl th.esta { background: #2B4C7E; }
-table.ctl td.esta { background: #EEF3FA; }
+table.ctl th.esta { background: #136A6E; }
+table.ctl td.esta { background: #EAF6F5; }
 table.ctl tr.mov td { background: #FFF8E6; }
 table.ctl tr.mov td.esta { background: #FDEBC8; }
 table.ctl tr.exc td { color: #B42318; }
-table.ctl tr.tot td { font-weight: bold; border-top: 2px solid var(--navy); background: #F4F6FA; }
+table.ctl tr.tot td { font-weight: bold; border-top: 2px solid var(--navy); background: #F2F7F7; }
 .casilla { display: flex; gap: 6px; align-items: center; font-size: 13px; margin: 4px 2px 10px; color: var(--muted); }
 .tag { display: inline-block; padding: 1px 7px; border-radius: 8px; background: var(--light); color: var(--acc); font-size: 11px; font-weight: bold; vertical-align: middle; }
 @media (min-width: 900px) {
@@ -170,10 +170,10 @@ table.ctl tr.tot td { font-weight: bold; border-top: 2px solid var(--navy); back
 main { max-width: 900px; padding: 24px 0 120px; }
 .barra .dentro { max-width: 900px; }
 .barra .boton { min-width: 140px; }
-.concepto { margin: 20px 0 8px; border: 1px solid #C9DAEE; border-radius: 8px; }
+.concepto { margin: 20px 0 8px; border: 1px solid #B9DEDB; border-radius: 8px; }
 .sub { margin-left: 32px; padding: 10px 14px; }
 .sub .captura input { width: 110px; }
-.sub:hover, a.card:hover { border-color: #AFC3DD; }
+.sub:hover, a.card:hover { border-color: #9FCFCB; }
 .sub.cambiado:hover { border-left-color: #E0A100; } .sub.error:hover { border-left-color: var(--err); }
 .boton:hover { filter: brightness(1.08); } .boton.sec:hover, .boton.peligro:hover { background: var(--gray); filter: none; }
 .ico:hover { background: rgba(255,255,255,.12); }
