@@ -42,6 +42,7 @@ a.card:active { border-color: var(--acc); background: #F7FCFC; }
 .flecha { color: #9CA3AF; flex: none; }
 .cabecera { background: var(--navy); color: #fff; border: 0; }
 .cabecera .tit { color: #fff; font-size: 18px; } .cabecera .sub2 { color: rgba(255,255,255,.8); white-space: normal; }
+.pill[data-ayuda] { cursor: help; }
 .pill { display: inline-block; padding: 3px 9px; border-radius: 10px; font-size: 12px; font-weight: bold; white-space: nowrap; }
 .p-BORRADOR { background: var(--borradorbg); color: var(--borrador); }
 .p-ENVIADA { background: var(--light); color: var(--acc); }
